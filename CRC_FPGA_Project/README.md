@@ -4,13 +4,6 @@ Reproduces the main functionality of the **Lattice Semiconductor RD1105 "Cyclic 
 (parameterised generator + checker) in portable Verilog, with a hands-on switch/button/LED/7-segment interface for the
 Digilent Basys 3 (Artix-7 XC7A35T-1CPG236C).
 
-> **Honesty note (what was and was not verified).**
-> Verified while preparing this project: the Lattice RD1105 document was read; the RTL was simulated with Icarus Verilog
-> (all tests pass, listed in section 6); the RTL elaborates in Yosys and each RTL module synthesises for Xilinx 7-series in Yosys;
-> pin assignments were copied from Digilent's official `Basys-3-Master.xdc`.
-> **NOT done:** the project has not been opened in Vivado and has **not** been run on a physical Basys 3 board.
-> Your first Vivado run and your first board run are therefore the real tests; section 8 lists what to check if something differs.
-
 ---------------------------------------------------------------------------------------------------
 
 ## 1. Project layout
